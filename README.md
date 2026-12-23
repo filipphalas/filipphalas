@@ -17,7 +17,7 @@ and researching LLM compression methods.
 
 ## Research
 
-### [Compressing Large Language Models](https://github.com/filipphalas/llm-quantization-review) — Literature Review
+### [Compressing Large Language Models](https://github.com/filipphalas/model-compression-review) — Literature Review
 
 Co-authored literature review on quantization, pruning and distillation for LLMs,
 covering 13 sources (AWQ, GPTQ, SparseGPT, Wanda, LLM-Pruner, DistilBERT and more).
